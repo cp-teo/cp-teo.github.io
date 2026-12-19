@@ -74,10 +74,10 @@ input[type=range]{width:100%;height:40px;margin:0;accent-color:var(--slate);curs
 .bar{display:flex;align-items:center;gap:4px 16px;flex-wrap:wrap;padding-block:8px}
 .name{flex:1 1 0;margin-right:auto;line-height:1.2;text-decoration:none;display:block;padding:4px 0}.name b{display:block;font-size:21px}.name span{font-size:14px;color:#dbe4f3}
 .lang{display:flex;border:1px solid #9fb2d4;border-radius:999px;overflow:hidden}.lang button{min-height:44px;min-width:48px;padding:0 12px;border:0;background:none;font-size:15px;color:#fff}.lang button[aria-pressed=true]{background:#fff;color:#2c3e5e;font-weight:600}.lang button:focus-visible{outline-offset:-4px}
-nav{display:flex;gap:4px;order:3;width:100%;padding-bottom:6px;align-items:center}nav a{flex:none;display:flex;align-items:center;gap:8px;min-height:46px;padding:0 15px;border-radius:999px;font-size:16px;font-weight:600;text-decoration:none;color:#e6ecf6;border:2px solid transparent}nav a:hover{background:#ffffff1f}nav a[aria-current=page]{background:#ffffff2e;color:#fff;border-color:#ffffffa0}nav .ic{width:20px;height:20px}
+nav{display:flex;flex-wrap:wrap;gap:4px;order:3;width:100%;padding-bottom:6px;align-items:center}nav a{flex:none;display:flex;align-items:center;gap:8px;min-height:46px;padding:0 15px;border-radius:999px;font-size:16px;font-weight:600;text-decoration:none;color:#e6ecf6;border:2px solid transparent}nav a:hover{background:#ffffff1f}nav a[aria-current=page]{background:#ffffff2e;color:#fff;border-color:#ffffffa0}nav .ic{width:20px;height:20px}
 nav .join{border:2px dashed #c9d6ea80;margin-left:auto}nav .cta{background:#fff;color:#2c3e5e}nav .cta:hover{background:#e6ecf6}nav .cta[aria-current=page]{background:#fff;color:#2c3e5e;border-color:#2c3e5e}
 @media(min-width:1180px){nav{order:0;width:auto;padding:0}nav .join{margin-left:10px}}
-@media(max-width:700px){nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}nav .home{display:none}nav a{flex-direction:column;justify-content:center;gap:2px;min-height:56px;padding:4px 2px;border-radius:12px;font-size:13px;line-height:1.15;text-align:center}nav .ic{width:22px;height:22px}nav .join{order:5;margin:0}nav .cta{order:4}}
+@media(max-width:900px){nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}nav .home{display:none}nav a{flex-direction:column;justify-content:center;gap:2px;min-height:56px;padding:4px 2px;border-radius:12px;font-size:13px;line-height:1.15;text-align:center}nav .ic{width:22px;height:22px}nav .join{order:5;margin:0}nav .cta{order:4}}
 @media(max-width:560px){.lang button{min-width:42px;padding:0 8px}}
 </style>
 <div class="draft"><div class="in" data-i="draft">Draft for review. Not yet approved for publication.</div></div>
@@ -98,11 +98,11 @@ nav .join{border:2px dashed #c9d6ea80;margin-left:auto}nav .cta{background:#fff;
 <style>
 #v-home{background:var(--band);color:#fff;padding-block:clamp(28px,5vw,64px)}
 .open{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,4vw,64px);align-items:center}
-.who{display:flex;align-items:center;gap:12px;margin-bottom:18px}.ava{display:grid;place-items:center;flex:none;width:56px;height:56px;border-radius:50%;background:#fff;color:#2c3e5e;font-weight:700;font-size:19px;overflow:hidden}.ava img{width:100%;height:100%;object-fit:cover}.who b{display:block;font-size:17px}.who span{font-size:15px;color:#dbe4f3}
-.open .say{font-size:20px;margin:16px 0 18px;color:#e6ecf6}
-.cred{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}.cred span{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;background:#ffffff1c;border:1px solid #ffffff3a;font-size:15px;font-weight:500}.cred .ic{width:18px;height:18px}
+.who{display:flex;align-items:center;gap:12px;margin-bottom:18px}.ava{display:grid;place-items:center;flex:none;width:56px;height:56px;border-radius:50%;background:#fff;color:#2c3e5e;font-weight:700;font-size:19px;overflow:hidden}.ava img{width:100%;height:100%;object-fit:cover}.who b{display:block;font-size:17px}.who div span{font-size:15px;color:#dbe4f3}.who .ava{color:#2c3e5e}
+.ticks{list-style:none;margin:16px 0 18px;padding:0;display:grid;gap:8px}.ticks li{display:flex;gap:10px;align-items:flex-start;font-size:19px;line-height:1.4;color:#e6ecf6}.ticks .ic{width:22px;height:22px;margin-top:2px;color:#fff;stroke-width:2.4}
+.cred{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px} .cred>span{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;background:#ffffff1c;border:1px solid #ffffff3a;font-size:15px;font-weight:500}.cred .ic{width:18px;height:18px}
 #v-home .btn{background:#fff;border-color:#fff;color:#2c3e5e}#v-home .btn.alt{background:none;color:#fff}#v-home .btn.alt:hover{background:#ffffff1f}
-.hcard{color:var(--ink);border:0;box-shadow:0 18px 40px #16233a40}.hcard h3{font-size:18px}
+.hcard{color:var(--ink);border:0;box-shadow:0 18px 40px #16233a40}.hook{font-size:clamp(22px,2.6vw,30px);font-weight:700;line-height:1.2;margin:0 0 14px;color:#fff}.hcard h3{font-size:18px}
 .go{list-style:none;margin:clamp(28px,4vw,48px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
 .go a{display:flex;flex-direction:column;gap:8px;height:100%;padding:18px;border-radius:18px;background:#ffffff14;border:1px solid #ffffff30;text-decoration:none}.go a:hover{background:#ffffff26}
 .go .ic{width:30px;height:30px}.go b{font-size:19px}.go span{color:#dbe4f3;font-size:15px;line-height:1.4}
@@ -113,16 +113,16 @@ nav .join{border:2px dashed #c9d6ea80;margin-left:auto}nav .cta{background:#fff;
 <div>
 <div class="who"><span class="ava" id="ava">CP</span><div><b>CP Teo</b><span data-i="hw">Unit trust and PRS consultant, Penang</span></div></div>
 <h1 data-i="h1">Your money. Your numbers. Your future.</h1>
-<p class="say" data-i="say">An engineer's approach to understanding your financial future.</p>
+<ul class="ticks"><li><svg class="ic"><use href="#i-check"/></svg><span data-i="say">An engineer's approach to understanding your financial future.</span></li><li><svg class="ic"><use href="#i-check"/></svg><span data-i="say2">See how small monthly savings build a bigger retirement.</span></li></ul>
 <div class="cred"><span><svg class="ic"><use href="#i-tape"/></svg><span data-i="cr1">26 years at Sony</span></span><span><svg class="ic"><use href="#i-grow"/></svg><span data-i="cr2">Nearly 20 years of investing</span></span></div>
 <div class="acts"><a class="btn" href="#calculate"><svg class="ic"><use href="#i-calc"/></svg><span data-i="cta">Calculate now</span></a><a class="btn alt" href="#about"><svg class="ic"><use href="#i-user"/></svg><span data-i="cta2">Meet CP Teo</span></a></div>
 </div>
-<div class="card hcard">
+<div><p class="hook" id="hook">Don't let waiting 10 years cost you RM157,000</p><div class="card hcard">
 <h3 data-i="hct">Same RM300 a month, ten years apart</h3>
 <svg class="ch" id="ch-hero" role="img" aria-label="Growth of RM300 a month from age 25 and from age 35, to age 60"></svg>
 <div class="leg" id="lg-hero"></div>
 <p class="small" id="hcap" style="margin-top:6px"></p>
-</div></div>
+</div></div></div>
 <ol class="go">
 <li><a href="#calculate"><svg class="ic"><use href="#i-calc"/></svg><b data-i="k1">Calculate</b><span data-i="k2">Understand your financial numbers.</span></a></li>
 <li><a href="#learn"><svg class="ic"><use href="#i-book"/></svg><b data-i="k3">Learn</b><span data-i="k4">See how time, savings and risk work.</span></a></li>
@@ -247,7 +247,7 @@ nav .join{border:2px dashed #c9d6ea80;margin-left:auto}nav .cta{background:#fff;
 <rect x="56" y="88" width="258" height="150" rx="16" style="fill:light-dark(#e6ecf6,#24314a)"/>
 <g class="cas" id="cas">
 <rect x="72" y="104" width="226" height="118" rx="10" fill="var(--card)" stroke="var(--line)" stroke-width="2"/>
-<rect x="86" y="114" width="198" height="26" rx="5" fill="var(--grey)"/><text id="wkl" x="185" y="132" text-anchor="middle" font-size="14" font-weight="700" fill="var(--ink)">SIDE A · ENGINEER</text>
+<rect x="86" y="114" width="198" height="26" rx="5" fill="var(--grey)"/><text id="wkl" x="185" y="132" text-anchor="middle" font-size="14" font-weight="700" fill="var(--ink)">SIDE A · CONSULTANT</text>
 <rect x="118" y="152" width="134" height="52" rx="26" style="fill:light-dark(#dde4ef,#2a3850)"/>
 <g class="reel"><circle cx="146" cy="178" r="21" fill="#3d3446"/><circle cx="146" cy="178" r="9" fill="var(--card)"/><path d="M146 169v-5M146 187v5M137 178h-5M155 178h5" stroke="var(--card)" stroke-width="3"/></g>
 <g class="reel"><circle cx="224" cy="178" r="15" fill="#3d3446"/><circle cx="224" cy="178" r="9" fill="var(--card)"/><path d="M224 169v-5M224 187v5M215 178h-5M233 178h5" stroke="var(--card)" stroke-width="3"/></g>
@@ -257,12 +257,12 @@ nav .join{border:2px dashed #c9d6ea80;margin-left:auto}nav .cta{background:#fff;
 </svg>
 <div>
 <div class="me"><span class="ava" id="ava2">CP</span><div><b>Teo Chong Peng</b><span data-i="meS">Butterworth, Penang</span></div></div>
-<div class="sides" role="group"><button type="button" id="sideA" aria-pressed="true"><span data-i="sa">Side A: Engineer</span><small data-i="saY">1991 to 2021</small></button><button type="button" id="sideB" aria-pressed="false"><span data-i="sb">Side B: Consultant</span><small data-i="sbY">2021 to now</small></button></div>
-<p class="tag" id="tagA" data-i="tA">Precision, problem solving, product development.</p><p class="tag" id="tagB" hidden data-i="tB">Understanding people, financial goals and long-term plans.</p>
-<ol class="tracks" id="trA"><li><div><b data-i="a1">1991 to 1995</b><span data-i="a2">Mechanical Engineering, University of Malaya</span></div></li><li><div><b data-i="a3">1995</b><span data-i="a4">R&amp;D engineer, Sony Penang</span></div></li><li><div><b data-i="a5">First design</b><span data-i="a6">Walkman WM-SR1</span></div></li><li><div><b data-i="a7">2014 to 2021</b><span data-i="a8">Senior purchasing manager</span></div></li></ol>
-<ol class="tracks" id="trB" hidden><li><div><b data-i="b1">Almost 20 years</b><span data-i="b2">Investing in Public Mutual funds himself</span></div></li><li><div><b data-i="b3">2021</b><span data-i="b4">Full-time unit trust and PRS consultant</span></div></li><li><div><b data-i="b5">Today</b><span data-i="b6">Agency supervisor, TBL Wealth Agency</span></div></li><li><div><b data-i="b7">Every client</b><span data-i="b8">Plans built on their own numbers</span></div></li></ol>
+<div class="sides" role="group"><button type="button" id="sideB" aria-pressed="true"><span data-i="sb">Side A: Consultant</span><small data-i="sbY">2021 to now</small></button><button type="button" id="sideA" aria-pressed="false"><span data-i="sa">Side B: Engineer</span><small data-i="saY">1991 to 2021</small></button></div>
+<p class="tag" id="tagA" hidden data-i="tA">Precision, problem solving, product development.</p><p class="tag" id="tagB" data-i="tB">Understanding people, financial goals and long-term plans.</p>
+<ol class="tracks" id="trA" hidden><li><div><b data-i="a1">1991 to 1995</b><span data-i="a2">Mechanical Engineering, University of Malaya</span></div></li><li><div><b data-i="a3">1995</b><span data-i="a4">R&amp;D engineer, Sony Penang</span></div></li><li><div><b data-i="a5">First design</b><span data-i="a6">Walkman WM-SR1</span></div></li><li><div><b data-i="a7">2014 to 2021</b><span data-i="a8">Senior purchasing manager</span></div></li></ol>
+<ol class="tracks" id="trB"><li><div><b data-i="b1">Almost 20 years</b><span data-i="b2">Personal investor in Public Mutual funds before advising others</span></div></li><li><div><b data-i="b3">2021</b><span data-i="b4">FIMM-registered unit trust and PRS consultant, bringing 30 years of engineering discipline</span></div></li><li><div><b data-i="b5">Today</b><span data-i="b6">Leading and mentoring at TBL Wealth Agency</span></div></li><li><div><b data-i="b7">Every client</b><span data-i="b8">Plans built around each client's actual cash flow and goals</span></div></li></ol>
 <p class="motto" data-i="mt">Check the figures. Ask what it costs. Explain it plainly.</p>
-<div class="acts" style="margin-top:16px"><a class="btn" href="#contact"><svg class="ic"><use href="#i-mail"/></svg><span data-i="mtc">Talk to CP Teo</span></a></div></div>
+<div class="acts" style="margin-top:16px"><a class="btn" href="#contact" data-topic="review"><svg class="ic"><use href="#i-clock"/></svg><span data-i="mtc">Book a 15-min review</span></a></div></div>
 </div></div>
 </div></section>
 
@@ -300,18 +300,19 @@ nav .join{border:2px dashed #c9d6ea80;margin-left:auto}nav .cta{background:#fff;
 <style>
 #v-team{background:light-dark(#2f4468,#0f1726);color:#fff;min-height:70vh}#v-team .vh .ic{color:#c9d6ea}
 .tbadge{display:inline-block;margin-top:10px;padding:4px 14px;border-radius:999px;border:2px dashed #c9d6ea80;font-size:15px;font-weight:600;color:#dbe4f3}
-.path{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;counter-reset:s}.path li{position:relative;counter-increment:s}.path .tile{height:100%;text-align:center;background:#ffffff14;border:1px solid #ffffff30}.path .ic{width:40px;height:40px;color:#c9d6ea}.path b::before{content:counter(s) ". "}.path p{color:#dbe4f3}
+.path{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;counter-reset:s}.path li{position:relative;counter-increment:s;display:grid;grid-row:span 3;grid-template-rows:subgrid}.path .tile{grid-row:1/-1;display:grid;grid-template-rows:subgrid;row-gap:6px;justify-items:center;align-content:start;text-align:center;background:#ffffff14;border:1px solid #ffffff30}.path .tile b{margin:0;align-self:end;text-wrap:balance}.path .tile p{margin:0;text-wrap:balance;line-height:1.45}.path .tile p span{white-space:nowrap}.path .ic{width:40px;height:40px;color:#c9d6ea}.path b::before{content:counter(s) ". "}.path p{color:#dbe4f3}
 .path li:not(:last-child)::after{content:"";position:absolute;top:44px;right:-12px;width:12px;height:3px;background:#c9d6ea}
-.whos{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.whos span{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:4px 16px;border-radius:999px;background:#ffffff1c;font-weight:500;font-size:16px}.whos .ic{width:20px;height:20px;color:#c9d6ea}
+.whos{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.whos>span{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:4px 16px;border-radius:999px;background:#ffffff1c;font-weight:500;font-size:16px}.whos .ic{width:20px;height:20px;color:#c9d6ea}
 .team2{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:end;margin-top:28px}
 #v-team .btn{background:#fff;border-color:#fff;color:#2c3e5e}
 @media(max-width:760px){.path{grid-template-columns:repeat(2,minmax(0,1fr))}.path li::after{display:none}.team2{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.path{grid-template-columns:minmax(0,1fr);gap:10px}.path li{grid-row:auto;display:block}.path .tile{display:grid;grid-template-columns:44px minmax(0,1fr);grid-template-rows:auto auto;column-gap:14px;row-gap:2px;justify-items:start;text-align:left;padding:14px 16px}.path .tile .ic{grid-row:1/3;align-self:center;width:36px;height:36px}.path .tile b{align-self:auto}}
 </style>
 <section class="view" id="v-team" data-v="team" hidden><div class="in">
 <div class="vh"><svg class="ic"><use href="#i-team"/></svg><h2 data-i="tm">Join my team at TBL Wealth Agency</h2></div>
 <span class="tbadge" data-i="tmb">For people who want to become consultants</span>
 <ol class="path">
-<li><div class="tile"><svg class="ic"><use href="#i-bag"/></svg><b data-i="p1">Any background</b><p data-i="p2">Part time or full time.</p></div></li>
+<li><div class="tile"><svg class="ic"><use href="#i-bag"/></svg><b data-i="p1">Open to all backgrounds</b><p data-i="p2"><span>Age 21+,</span> <span>3+ SPM credits</span><br>Part or full time</p></div></li>
 <li><div class="tile"><svg class="ic"><use href="#i-pen"/></svg><b data-i="p3">Pass the exam</b><p data-i="p4">I'll guide your preparation.</p></div></li>
 <li><div class="tile"><svg class="ic"><use href="#i-badge"/></svg><b data-i="p5">Register with FIMM</b><p data-i="p6">Required before advising investors.</p></div></li>
 <li><div class="tile"><svg class="ic"><use href="#i-grow"/></svg><b data-i="p7">Grow</b><p data-i="p8">Manage your own money, then help others.</p></div></li>
@@ -326,7 +327,7 @@ nav .join{border:2px dashed #c9d6ea80;margin-left:auto}nav .cta{background:#fff;
 footer{background:var(--band);color:#dbe4f3;font-size:14px;padding-block:22px}footer p{max-width:100ch}footer p+p{margin-top:8px}footer a{color:#fff}
 @media print{body>*:not(main),main>section:not(#v-calculate),.sub,#v-calculate .vh,.acts,.cmp input[type=range],.mini,.draft{display:none!important}#v-calculate{padding:0;background:#fff}.card{border:0;padding:0}.phead,.pnote{display:block;font-size:12px;margin:0 0 12px}.pnote{margin-top:16px}body{color:#000;background:#fff}}
 </style>
-<footer><div class="in"><p data-i="f1">Unit trust and PRS investments are not capital protected. Prices and distributions can go down as well as up. Past performance does not indicate future performance. Read the prospectus or disclosure document and product highlights sheet, and consider fees, charges and risks, before investing.</p>
+<footer><div class="in"><p data-i="f1">Like all market-linked investments, unit trust and PRS values and distributions may rise or fall over time, and past performance does not indicate future performance. Read the prospectus or disclosure document and product highlights sheet, and consider fees, charges and risks, before investing.</p>
 <p data-i="f2">Personal website of Teo Chong Peng (CP Teo), not an official Public Mutual website. Not an offer or recommendation. Calculator results are scenario illustrations based on your assumptions, not forecasts. Tax and EPF figures checked December 2026.</p></div></footer>
 
 <script>
@@ -343,6 +344,7 @@ n0:['首页','Utama'],n1:['计算','Kira'],n2:['学习','Belajar'],n3:['关于 C
 hw:['单位信托与 PRS 顾问，槟城','Perunding unit amanah dan PRS, Pulau Pinang'],
 h1:['您的钱，您的数字，您的未来。','Wang anda. Angka anda. Masa depan anda.'],
 say:['用工程师的方法，看懂您的财务未来。','Pendekatan seorang jurutera untuk memahami masa depan kewangan anda.'],
+say2:['看看每月小额储蓄，如何累积成更充裕的退休金。','Lihat bagaimana simpanan bulanan yang kecil membina persaraan yang lebih besar.'],
 cr1:['索尼26年','26 tahun di Sony'],cr2:['将近20年投资经验','Hampir 20 tahun melabur'],
 cta:['马上计算','Kira sekarang'],cta2:['认识 CP Teo','Kenali CP Teo'],
 hct:['同样每月 RM300，早十年开始','RM300 sebulan, bermula 10 tahun berbeza'],
@@ -366,21 +368,21 @@ r5:['过去不等于承诺','Masa lalu bukan janji'],r6:['过去的表现不能�
 r9:['以上费率仅为例子。每只基金的实际收费，列在其产品重点说明书（PHS）中。','Kadar fi di atas hanya contoh. Caj sebenar setiap dana dinyatakan dalam PHS dana itu.'],
 a0:['两个面，同一种做法','Dua sisi, satu pendekatan'],
 wkt:['一台随身卡带播放机，就像他在索尼设计的第一款','Pemain kaset mudah alih, seperti yang pertama direkanya di Sony'],meS:['槟城北海','Butterworth, Pulau Pinang'],
-sa:['A 面：工程师','Sisi A: Jurutera'],sb:['B 面：顾问','Sisi B: Perunding'],saY:['1991至2021年','1991 hingga 2021'],sbY:['2021年至今','2021 hingga kini'],
+sa:['B 面：工程师','Sisi B: Jurutera'],sb:['A 面：顾问','Sisi A: Perunding'],saY:['1991至2021年','1991 hingga 2021'],sbY:['2021年至今','2021 hingga kini'],
 tA:['精准、解决问题、产品开发。','Ketepatan, penyelesaian masalah, pembangunan produk.'],tB:['了解人、理财目标与长期计划。','Memahami orang, matlamat kewangan dan pelan jangka panjang.'],
 a1:['1991至1995年','1991 hingga 1995'],a2:['马来亚大学机械工程系','Kejuruteraan Mekanikal, Universiti Malaya'],a3:['1995年','1995'],a4:['槟城索尼研发工程师','Jurutera R&amp;D, Sony Pulau Pinang'],a5:['第一款设计','Reka bentuk pertama'],a6:['Walkman WM-SR1','Walkman WM-SR1'],a7:['2014至2021年','2014 hingga 2021'],a8:['高级采购经理','Pengurus kanan pembelian'],
-b1:['将近20年','Hampir 20 tahun'],b2:['自己投资 Public Mutual 基金','Melabur sendiri dalam dana Public Mutual'],b3:['2021年','2021'],b4:['全职单位信托与 PRS 顾问','Perunding unit amanah dan PRS sepenuh masa'],b5:['现在','Kini'],b6:['TBL Wealth Agency 代理主管','Penyelia agensi, TBL Wealth Agency'],b7:['每位客户','Setiap pelanggan'],b8:['用自己的数字做计划','Pelan berdasarkan angka sendiri'],
-mt:['核对数字，问清成本，讲得明白。','Semak angka. Tanya kosnya. Terangkan dengan jelas.'],mtc:['和 CP Teo 聊聊','Berbual dengan CP Teo'],
+b1:['将近20年','Hampir 20 tahun'],b2:['在指导别人之前，自己已是 Public Mutual 基金的投资者','Pelabur peribadi dalam dana Public Mutual sebelum menasihati orang lain'],b3:['2021年','2021'],b4:['FIMM 注册单位信托与 PRS 顾问，带来30年工程专业的严谨作风','Perunding unit amanah dan PRS berdaftar FIMM, membawa disiplin kejuruteraan 30 tahun'],b5:['现在','Kini'],b6:['在 TBL Wealth Agency 带领和培养团队','Memimpin dan membimbing di TBL Wealth Agency'],b7:['每位客户','Setiap pelanggan'],b8:['按每位客户的实际现金流和目标量身规划','Pelan dibina mengikut aliran tunai sebenar dan matlamat setiap pelanggan'],
+mt:['核对数字，问清成本，讲得明白。','Semak angka. Tanya kosnya. Terangkan dengan jelas.'],mtc:['预约15分钟检讨','Tempah semakan 15 minit'],
 ct:['做决定之前，先听听意见','Dapatkan bimbingan sebelum membuat keputusan'],ct0:['告诉我，您希望这笔钱为您做什么','Beritahu saya apa yang anda mahu wang anda lakukan'],ct1:['English、中文或 BM 都可以，我亲自回复。','English, 中文 atau BM. Saya balas sendiri.'],li:['或在 LinkedIn 给我留言','Atau hantar mesej di LinkedIn'],
 m1:['您的名字','Nama anda'],m2:['主题','Topik'],m3:['留言','Mesej anda'],m4:['用电邮应用打开','Buka dalam aplikasi e-mel'],m5:['复制留言','Salin mesej'],m6:['在电邮应用按下发送之前，不会寄出任何东西。','Tiada apa-apa dihantar sehingga anda tekan hantar dalam aplikasi e-mel.'],
 nx:['接下来会怎样','Apa yang berlaku seterusnya'],
 t1:['聊聊','Berbual'],t2:['带上计算结果，或什么都不带。','Bawa keputusan kalkulator, atau tiada apa-apa.'],t3:['看是否合适','Semak kesesuaian'],t4:['适合性评估决定您的风险水平。','Penilaian kesesuaian menentukan tahap risiko anda.'],t5:['阅读并决定','Baca dan putuskan'],t6:['把文件带回家，按自己的节奏决定。','Bawa pulang dokumen. Putuskan mengikut masa anda.'],t7:['定期检讨','Semak semula'],t8:['人生改变，计划也跟着调整。','Pelan anda seiring dengan perubahan hidup.'],
 pay:['只付款给 Public Mutual，绝不付给顾问。可在 FIMM 的 <a href="https://www.fimm.com.my/search/">Is My Consultant Authorised?</a> 页面查询任何顾问。','Bayar kepada Public Mutual sahaja, bukan perunding. Semak mana-mana perunding di halaman FIMM <a href="https://www.fimm.com.my/search/">Is My Consultant Authorised?</a>'],
 tm:['加入我在 TBL Wealth Agency 的团队','Sertai pasukan saya di TBL Wealth Agency'],tmb:['给想成为顾问的人','Untuk mereka yang mahu menjadi perunding'],
-p1:['任何背景','Apa-apa latar belakang'],p2:['兼职或全职。','Separuh masa atau sepenuh masa.'],p3:['通过考试','Lulus peperiksaan'],p4:['我会指导您准备。','Saya akan bimbing persediaan anda.'],p5:['向 FIMM 注册','Daftar dengan FIMM'],p6:['向投资者提供建议前必须注册。','Wajib sebelum menasihati pelabur.'],p7:['成长','Berkembang'],p8:['先管好自己的钱，再帮助别人。','Urus wang sendiri, kemudian bantu orang lain.'],
+p1:['欢迎各种背景','Terbuka kepada semua latar belakang'],p2:['<span>21岁以上，</span><span>SPM 至少3科优等</span><br>兼职或全职','<span>Umur 21+,</span> <span>min. 3 kredit SPM</span><br>Separuh atau sepenuh masa'],p3:['通过考试','Lulus peperiksaan'],p4:['<span>我会指导您准备。</span>','Saya akan bimbing persediaan anda.'],p5:['向 FIMM 注册','Daftar dengan FIMM'],p6:['<span>向投资者提供建议前</span><span>必须注册。</span>','Wajib sebelum menasihati pelabur.'],p7:['成长','Berkembang'],p8:['<span>先管好自己的钱，</span><span>再帮助别人。</span>','Urus wang sendiri, kemudian bantu orang lain.'],
 tw:['欢迎加入','Dialu-alukan'],wa:['文员','Kerani'],wb:['行政人员','Pentadbir'],wc:['会计','Akauntan'],wd:['工程师','Jurutera'],we:['教师','Guru'],
 tm3:['询问加入详情','Tanya tentang menyertai'],tm2:['决定之前，欢迎问我顾问的收入方式。','Tanya saya bagaimana perunding dibayar sebelum membuat keputusan.'],
-f1:['单位信托和 PRS 投资并不保本。价格和收益分配可升可跌。过去的表现不代表未来的表现。投资前请阅读基金说明书或披露文件以及产品重点说明书，并考虑费用、收费和风险。','Pelaburan unit amanah dan PRS tidak dilindungi modal. Harga dan pengagihan boleh turun dan naik. Prestasi lalu tidak menunjukkan prestasi masa hadapan. Baca prospektus atau dokumen penzahiran dan helaian maklumat produk, serta pertimbangkan fi, caj dan risiko sebelum melabur.'],
+f1:['与所有和市场挂钩的投资一样，单位信托和 PRS 的价值及收益分配会随时间起伏，过去的表现不代表未来的表现。投资前请阅读基金说明书或披露文件以及产品重点说明书，并考虑费用、收费和风险。','Seperti semua pelaburan berkaitan pasaran, nilai dan pengagihan unit amanah serta PRS boleh naik atau turun dari semasa ke semasa, dan prestasi lalu tidak menunjukkan prestasi masa hadapan. Baca prospektus atau dokumen penzahiran dan helaian maklumat produk, serta pertimbangkan fi, caj dan risiko sebelum melabur.'],
 f2:['Teo Chong Peng（CP Teo）的个人网站，并非 Public Mutual 官方网站。不构成要约或建议。计算结果是根据您的假设所作的情境模拟，不是预测。税务和公积金数字于2026年12月核对。如有出入，以英文版为准。','Laman web peribadi Teo Chong Peng (CP Teo), bukan laman web rasmi Public Mutual. Bukan tawaran atau cadangan. Keputusan kalkulator ialah simulasi senario berdasarkan andaian anda, bukan ramalan. Angka cukai dan KWSP disemak Disember 2026. Versi bahasa Inggeris digunakan jika terdapat perbezaan.']};
 
 /* Script text: [English, 简体中文, Bahasa Melayu] */
@@ -398,16 +400,16 @@ pInc:['Annual taxable income','年度应课税收入','Pendapatan bercukai tahun
 pCon:['Annual PRS contribution','年度 PRS 供款','Caruman PRS tahunan'],pLim:['Tax relief limit','税务减免上限','Had pelepasan cukai'],pLimV:['RM3,000 a year, YA 2026','每年 RM3,000，2026课税年','RM3,000 setahun, TT 2026'],pYrs:['Keep contributing for','持续供款','Terus mencarum selama'],day:['RM10 a day','每天 RM10','RM10 sehari'],
 lMon:['Monthly amount','每月数额','Jumlah bulanan'],lAge:['Start at age','几岁开始','Mula pada umur'],lLate:['Compare: start later by','比较：延后开始','Bandingkan: mula lewat'],
 vGoal:['Your goal at 60','60岁时的目标','Matlamat pada umur 60'],xSpend:['Monthly spending today','目前每月开销','Perbelanjaan bulanan hari ini'],
-cmp:['Compare','比较','Bandingkan'],real:["In today's money",'以今天的币值','Dalam nilai wang hari ini'],rTry:['Add more each month','每月多存','Tambah setiap bulan'],eLate:['Start later by','延后开始','Mula lewat'],
+cmp:['Compare','比较','Bandingkan'],real:["In today's money",'以今天的币值','Dalam nilai wang hari ini'],rTry:['Add more each month','每月多存','Tambah setiap bulan'],eLate:['Compare: wait','比较：等待','Bandingkan: tunggu'],
 gB:['Another monthly amount','另一个每月数额','Jumlah bulanan lain'],gFd:['Fixed deposit at','定期存款利率','Simpanan tetap pada'],gLate:['Start later by','延后开始','Mula lewat'],
 pdf:['PDF','PDF','PDF'],copy:['Copy','复制','Salin'],mail:['Email CP Teo','电邮 CP Teo','E-mel CP Teo'],reset:['Reset','重设','Set semula'],done:['Copied','已复制','Disalin'],fail:['Could not copy','无法复制','Gagal disalin'],
-noteR:['Scenario simulation, not a forecast: your assumed rate, the same every year, before fees. Real returns vary and can be negative.','情境模拟，不是预测：按您假设的回报率，年年相同，未计费用。实际回报会变动，也可能为负。','Simulasi senario, bukan ramalan: kadar andaian anda, sama setiap tahun, sebelum fi. Pulangan sebenar berubah dan boleh negatif.'],
+noteR:['Scenario simulation, not a forecast: your assumed rate, the same every year, before fees. Real returns vary.','情境模拟，不是预测：按您假设的回报率，年年相同，未计费用。实际回报会有变动。','Simulasi senario, bukan ramalan: kadar andaian anda, sama setiap tahun, sebelum fi. Pulangan sebenar berubah-ubah.'],
 srcR:['EPF benchmark: <a href="https://bernama.com/en/news.php?id=2507725">Retirement Income Adequacy framework</a>, from 1 Jan 2026. Checked Dec 2026.','公积金标准：<a href="https://bernama.com/en/news.php?id=2507725">退休收入充足框架</a>，2026年1月1日起。2026年12月核对。','Penanda aras KWSP: <a href="https://bernama.com/en/news.php?id=2507725">rangka kerja Kecukupan Pendapatan Persaraan</a>, dari 1 Jan 2026. Disemak Dis 2026.'],
 srcP:['YA 2026 resident rates incl. RM400 rebate (<a href="https://www.pwc.com/my/en/publications/mtb/personal-income-tax.html">PwC tax booklet</a>). Relief: <a href="https://www.hasil.gov.my/en/individual/individual-life-cycle/income-declaration/tax-reliefs/">LHDN</a>, until YA 2030; later years assume it continues. Checked Dec 2026. LHDN decides final tax.','2026课税年居民税率，含 RM400 回扣（<a href="https://www.pwc.com/my/en/publications/mtb/personal-income-tax.html">PwC 税务手册</a>）。减免：<a href="https://www.hasil.gov.my/en/individual/individual-life-cycle/income-declaration/tax-reliefs/">LHDN</a>，至2030课税年，之后假设延续。2026年12月核对。最终以内陆税收局为准。','Kadar pemastautin TT 2026 termasuk rebat RM400 (<a href="https://www.pwc.com/my/en/publications/mtb/personal-income-tax.html">buku cukai PwC</a>). Pelepasan: <a href="https://www.hasil.gov.my/en/individual/individual-life-cycle/income-declaration/tax-reliefs/">LHDN</a>, sehingga TT 2030; tahun kemudian diandaikan berterusan. Disemak Dis 2026. LHDN menentukan cukai muktamad.'],
 asm:['Assumptions','假设','Andaian'],aR:['Return {r}% a year, the same every year','每年回报 {r}%，年年相同','Pulangan {r}% setahun, sama setiap tahun'],aI:['Inflation {i}% a year','每年通胀 {i}%','Inflasi {i}% setahun'],aF:['Fees and charges not included','未计入费用和收费','Fi dan caj tidak termasuk'],aS:['Scenario simulation, not a forecast of returns.','这是情境模拟，不是回报预测。','Simulasi senario, bukan ramalan pulangan.'],
-tRet:['Retirement','退休','Persaraan'],tEdu:["Children's education",'孩子的教育','Pendidikan anak'],tGrow:['Investing regularly','定期投资','Melabur secara berkala'],tPrs:['PRS and tax relief','PRS 与税务减免','PRS dan pelepasan cukai'],tOwn:['Funds I already own','我已持有的基金','Dana yang sudah saya miliki'],tTeam:['Joining the team','加入团队','Menyertai pasukan'],tOther:['Something else','其他','Lain-lain'],topicQ:['Choose a topic','请选择','Pilih topik'],
+tRet:['Retirement','退休','Persaraan'],tEdu:["Children's education",'孩子的教育','Pendidikan anak'],tGrow:['Investing regularly','定期投资','Melabur secara berkala'],tPrs:['PRS and tax relief','PRS 与税务减免','PRS dan pelepasan cukai'],tOwn:['Funds I already own','我已持有的基金','Dana yang sudah saya miliki'],tReview:['A 15-min review','15分钟检讨','Semakan 15 minit'],tTeam:['Joining the team','加入团队','Menyertai pasukan'],tOther:['Something else','其他','Lain-lain'],topicQ:['Choose a topic','请选择','Pilih topik'],
 hi:['Hello Mr Teo,','Teo 先生您好：','Salam sejahtera Encik Teo,'],subj:['Enquiry from your website','来自您网站的询问','Pertanyaan daripada laman web anda'],ph:['What would you like to plan for?','您想为什么做准备？','Apakah yang anda ingin rancang?'],mine:['My numbers','我的数字','Angka saya'],
-sideA:['SIDE A · ENGINEER','A 面 · 工程师','SISI A · JURUTERA'],sideB:['SIDE B · CONSULTANT','B 面 · 顾问','SISI B · PERUNDING'],
+sideA:['SIDE B · ENGINEER','B 面 · 工程师','SISI B · JURUTERA'],sideB:['SIDE A · CONSULTANT','A 面 · 顾问','SISI A · PERUNDING'],
 split:['<div><b>70%</b>Sub-account A. Locked until 55.</div><div><b>30%</b>Sub-account B. One withdrawal a year, 8% tax penalty. Housing and healthcare exempt.</div>','<div><b>70%</b>A 户头。锁定到55岁。</div><div><b>30%</b>B 户头。每年可提一次，扣8%税务罚款。房屋和医疗提款豁免。</div>','<div><b>70%</b>Subakaun A. Dikunci hingga 55.</div><div><b>30%</b>Subakaun B. Satu pengeluaran setahun, penalti cukai 8%. Perumahan dan kesihatan dikecualikan.</div>']};
 
 let lang='en';const LI={en:0,zh:1,ms:2},t=k=>S[k][LI[lang]],L=(...a)=>a[LI[lang]],C2=()=>lang==='zh'?'：':': ';
@@ -476,22 +478,22 @@ ret(){const a=val('rAge'),Rt=Math.max(val('rRet'),a+1),Z=Math.max(val('rEnd'),Rt
  const gap=need-have,more=gap>0?gap/fac(i,n):0,df=y=>real?(1+g)**(y-a):1,last=A.out===null?Z:Math.floor(A.out),l100=C.out===null?Z:Math.floor(C.out),H=v=>real?v/(1+g)**(Rt-a):v,put=P+m*n;
  return{stats:[[L(`Projected at ${Rt}`,`${Rt} 岁时预计`,`Anggaran pada ${Rt}`),ab(H(have))],[L(`Needed at ${Rt}`,`${Rt} 岁时所需`,`Diperlukan pada ${Rt}`),ab(H(need))],[gap>0?L('Gap','差距','Jurang'):L('Surplus','盈余','Lebihan'),ab(H(Math.abs(gap)))],[L('Extra a month to close it','每月需多存','Tambahan sebulan'),gap>0?ab(more):'RM0']],
   spec:{x:rng(a,Z),xf:v=>String(v),rj:Rt-a,ser:[{v:A.o.map((v,j)=>v/df(a+j)),c:'a1',n:L('Your savings','您的储蓄','Simpanan anda')},...(x?[{v:Bx.o.map((v,j)=>v/df(a+j)),c:'l1',n:L(`+${rm(x)}/month`,`每月多存 ${rm(x)}`,`+${rm(x)}/bulan`)}]:[])],dot:{j:Rt-a,y:H(need),t:L('Needed','所需','Diperlukan')}},
-  ins:[['cash',L(`You put in <b>${ab(H(put))}</b> by ${Rt}. Assumed growth adds <b>${ab(H(have-put))}</b>.`,`到 ${Rt} 岁您投入 <b>${ab(H(put))}</b>，假设增长另加 <b>${ab(H(have-put))}</b>。`,`Anda masukkan <b>${ab(H(put))}</b> menjelang ${Rt}. Pertumbuhan andaian menambah <b>${ab(H(have-put))}</b>.`)],
+  ins:[['cash',L(`Your current saving: <b>${ab(H(put))}</b> (${rm(P)} now + ${rm(m)} a month to ${Rt}). Assumed growth adds <b>${ab(H(have-put))}</b>.`,`您目前的储蓄：<b>${ab(H(put))}</b>（现有 ${rm(P)}＋每月 ${rm(m)} 存到 ${Rt} 岁）。假设增长另加 <b>${ab(H(have-put))}</b>。`,`Simpanan semasa anda: <b>${ab(H(put))}</b> (${rm(P)} sekarang + ${rm(m)} sebulan hingga ${Rt}). Pertumbuhan andaian menambah <b>${ab(H(have-put))}</b>.`)],
    ['target',gap>0?L(`To spend ${rm(s)} a month (today's prices) until ${Z}, you're <b>${ab(H(gap))}</b> short. At this rate the money lasts until about <b>${last}</b>.`,`要每月花 ${rm(s)}（今天物价）到 ${Z} 岁，还差 <b>${ab(H(gap))}</b>。按此计算，钱大约用到 <b>${last}</b> 岁。`,`Untuk belanja ${rm(s)} sebulan (harga hari ini) hingga ${Z}, anda kurang <b>${ab(H(gap))}</b>. Wang bertahan hingga kira-kira <b>${last}</b>.`):L(`You're <b>${ab(H(-gap))}</b> ahead of what ${rm(s)} a month until ${Z} needs.`,`比每月 ${rm(s)} 到 ${Z} 岁所需多出 <b>${ab(H(-gap))}</b>。`,`Anda <b>${ab(H(-gap))}</b> melebihi keperluan ${rm(s)} sebulan hingga ${Z}.`)],
    ['plus',L(`Each extra <b>RM100 a month</b> adds about <b>${ab(H(100*fac(i,n)))}</b> by ${Rt}${gap>0?`, and the money lasts until about ${l100}`:''}.`,`每月多存 <b>RM100</b>，到 ${Rt} 岁约多 <b>${ab(H(100*fac(i,n)))}</b>${gap>0?`，钱可用到约 ${l100} 岁`:''}。`,`Setiap <b>RM100 sebulan</b> tambahan menambah kira-kira <b>${ab(H(100*fac(i,n)))}</b> menjelang ${Rt}${gap>0?`, dan wang bertahan hingga kira-kira ${l100}`:''}.`)],
    ['epf',L(`EPF's "adequate savings" benchmark is <b>RM650,000</b> at 60.`,`公积金局的"充足储蓄"标准是60岁时 <b>RM650,000</b>。`,`Penanda aras "simpanan mencukupi" KWSP ialah <b>RM650,000</b> pada umur 60.`)]],
   mini:[L(`At ${Rt}`,`${Rt} 岁时`,`Pada ${Rt}`),ab(H(have))]}},
 edu(){const a=val('eAge'),u=Math.max(val('eUni'),a+1),y=u-a,c=val('eCost'),h=val('eHave'),gi=val('eInf')/100,r=val('eRate')/100,i=mi(r),n=y*12,fu=c*(1+gi)**y,hv=h*(1+i)**n,m=Math.max(0,fu-hv)/fac(i,n),Lt=Math.min(val('eLate'),y-1),mL=Lt>=1?Math.max(0,fu-hv)/fac(i,(y-Lt)*12):m;
  const A=path(h,m,r,y),Bv=path(0,mL,r,y,Lt).map((v,j)=>v+h*(1+i)**(12*j)),own=rng(0,y).map(j=>h+m*12*j);
- return{stats:[[L('Set aside each month','每月准备','Peruntukan sebulan'),ab(m)],[L(`Cost at ${u}`,`${u} 岁时费用`,`Kos pada ${u}`),ab(fu)],[L('Years to save','储蓄年数','Tahun menyimpan'),yrs(y)],[L(`Start ${yrs(Lt)} later`,`延后 ${Lt} 年`,`Mula ${Lt} tahun lewat`),Lt>=1?ab(mL)+L('/mo','／月','/bln'):'–']],
-  spec:{x:rng(a,u),xf:v=>L('Age '+v,v+'岁','Umur '+v),ser:[{v:A,c:'a2',r:A.map((v,j)=>v-own[j]),n:L('Assumed growth','假设收益','Pertumbuhan andaian')},{v:own,c:'a1',n:L('Your money','您的钱','Wang anda')},...(Lt>=1?[{v:Bv,c:'l1',n:L(`Start ${yrs(Lt)} later`,`延后 ${Lt} 年`,`Mula ${Lt} tahun lewat`)}]:[])],hl:{y:fu,t:L(`Cost at ${u}: ${ab(fu)}`,`${u} 岁时：${ab(fu)}`,`Kos pada ${u}: ${ab(fu)}`)}},
+ return{stats:[[L('Set aside each month','每月准备','Peruntukan sebulan'),ab(m)],[L(`Cost at ${u}`,`${u} 岁时费用`,`Kos pada ${u}`),ab(fu)],[L('Years to save','储蓄年数','Tahun menyimpan'),yrs(y)],[L(`Wait ${yrs(Lt)}`,`等 ${Lt} 年`,`Tunggu ${Lt} tahun`),Lt>=1?ab(mL)+L('/mo','／月','/bln'):'–']],
+  spec:{x:rng(a,u),xf:v=>L('Age '+v,v+'岁','Umur '+v),ser:[{v:A,c:'a2',r:A.map((v,j)=>v-own[j]),n:L('Assumed growth','假设收益','Pertumbuhan andaian')},{v:own,c:'a1',n:L('Your money','您的钱','Wang anda')},...(Lt>=1?[{v:Bv,c:'l1',n:L(`Wait ${yrs(Lt)}`,`等 ${Lt} 年`,`Tunggu ${Lt} tahun`)}]:[])],hl:{y:fu,t:L(`Cost at ${u}: ${ab(fu)}`,`${u} 岁时：${ab(fu)}`,`Kos pada ${u}: ${ab(fu)}`)}},
   ins:[['cash',L(`Your own money: <b>${ab(own[y])}</b>. Assumed growth covers <b>${ab(A[y]-own[y])}</b> of the cost.`,`您自己的钱：<b>${ab(own[y])}</b>。假设增长负担 <b>${ab(A[y]-own[y])}</b>。`,`Wang anda sendiri: <b>${ab(own[y])}</b>. Pertumbuhan andaian menampung <b>${ab(A[y]-own[y])}</b>.`)],
    ['grow',L(`The cost rises from ${rm(c)} today to <b>${ab(fu)}</b> at an assumed ${+(gi*100).toFixed(2)}% a year.`,`费用从今天 ${rm(c)}，按假设每年 ${+(gi*100).toFixed(2)}% 涨到 <b>${ab(fu)}</b>。`,`Kos naik daripada ${rm(c)} hari ini kepada <b>${ab(fu)}</b> pada andaian ${+(gi*100).toFixed(2)}% setahun.`)],
    ['plus',L(`Each extra <b>RM100 a month</b> adds about <b>${ab(100*fac(i,n))}</b> by ${u}.`,`每月多存 <b>RM100</b>，到 ${u} 岁约多 <b>${ab(100*fac(i,n))}</b>。`,`Setiap <b>RM100 sebulan</b> tambahan menambah kira-kira <b>${ab(100*fac(i,n))}</b> menjelang ${u}.`)],
    ...(Lt>=1&&m>0?[['clock',L(`Waiting ${yrs(Lt)} means <b>${ab(mL)}</b> a month, ${Math.round((mL/m-1)*100)}% more.`,`延后 ${Lt} 年，每月要 <b>${ab(mL)}</b>，多了 ${Math.round((mL/m-1)*100)}%。`,`Menunggu ${Lt} tahun bermakna <b>${ab(mL)}</b> sebulan, ${Math.round((mL/m-1)*100)}% lebih.`)]]:[])],
   mini:[L('Each month','每月','Sebulan'),ab(m)]}},
 grow(){const P=val('gInit'),m=val('gMon'),Y=val('gYrs'),r=val('gRate')/100,g=val('gInf')/100,real=val('gReal'),d=j=>real?(1+g)**j:1,i=mi(r);
- const An=path(P,m,r,Y),A=An.map((v,j)=>v/d(j)),own=rng(0,Y).map(j=>(P+m*12*j)/d(j)),ser=[{v:A,c:'a2',r:A.map((v,j)=>v-own[j]),n:L('Assumed growth','假设收益','Pertumbuhan andaian')},{v:own,c:'a1',n:L('Principal','本金','Modal')}],ex=[];
+ const An=path(P,m,r,Y),A=An.map((v,j)=>v/d(j)),own=rng(0,Y).map(j=>(P+m*12*j)/d(j)),ser=[{v:A,c:'a2',r:A.map((v,j)=>v-own[j]),n:L('Assumed growth','假设收益','Pertumbuhan andaian')},{v:own,c:'a1',n:L('Principal','本金','Modal')},...(real?[]:[{v:An.map((v,j)=>v/(1+g)**j),c:'l3',n:L(`After ${+(g*100).toFixed(2)}% inflation`,`扣除 ${+(g*100).toFixed(2)}% 通胀后`,`Selepas inflasi ${+(g*100).toFixed(2)}%`)}])],ex=[];
  if(val('gcB')){const mb=val('gB'),v=path(P,mb,r,Y).map((q,j)=>q/d(j));ser.push({v,c:'l1',n:L(`${rm(mb)}/month`,`每月 ${rm(mb)}`,`${rm(mb)}/bulan`)});ex.push(L(`${rm(mb)} a month instead: <b>${ab(v[Y])}</b>`,`改为每月 ${rm(mb)}：<b>${ab(v[Y])}</b>`,`${rm(mb)} sebulan: <b>${ab(v[Y])}</b>`))}
  if(val('gcFd')){const fr=val('gFd'),v=path(P,m,fr/100,Y).map((q,j)=>q/d(j));ser.push({v,c:'l2',n:L(`FD ${fr}%`,`定存 ${fr}%`,`FD ${fr}%`)});ex.push(L(`Fixed deposit at ${fr}%: <b>${ab(v[Y])}</b>`,`定存 ${fr}%：<b>${ab(v[Y])}</b>`,`Simpanan tetap ${fr}%: <b>${ab(v[Y])}</b>`))}
  if(val('gcL')){const w=Math.min(val('gLate'),Y-1),v=path(P,m,r,Y,w).map((q,j)=>q/d(j));ser.push({v,c:'l3',n:L(`Start ${yrs(w)} later`,`延后 ${w} 年`,`Mula ${w} tahun lewat`)});ex.push(L(`Starting ${yrs(w)} later: <b>${ab(v[Y])}</b>`,`延后 ${w} 年：<b>${ab(v[Y])}</b>`,`Mula ${w} tahun lewat: <b>${ab(v[Y])}</b>`))}
@@ -504,12 +506,12 @@ grow(){const P=val('gInit'),m=val('gMon'),Y=val('gYrs'),r=val('gRate')/100,g=val
    ...(ex.length?[['chart',ex.join('<br>')]]:[])],
   mini:[L('Final amount','最终金额','Jumlah akhir'),ab(A[Y])]}},
 prs(){const c=val('pInc'),k=val('pCon'),N=val('pYrs'),r=val('pRate')/100,rel=Math.min(k,3000),x=tax(c),y=tax(Math.max(0,c-rel)),sv=x-y,mr=band(c);
- $('pMr').textContent=L(`Your marginal rate: ${mr*100}%`,`您的边际税率：${mr*100}%`,`Kadar marginal anda: ${mr*100}%`);
+ const mp=Math.round(mr*100);$('pMr').textContent=L(`Your marginal rate: ${mp}%`,`您的边际税率：${mp}%`,`Kadar marginal anda: ${mp}%`);
  const pot=path(0,k/12,r,N),own=rng(0,N).map(j=>k*j),cum=rng(0,N).map(j=>sv*j);
  return{stats:[[L('Tax saved this year','今年省税','Cukai dijimatkan tahun ini'),rm(sv)],[L('Eligible relief','可申请减免','Pelepasan layak'),rm(rel)],[L('Real cost after tax saved','扣除省税后实际成本','Kos sebenar selepas cukai'),rm(k-sv)],[L(`Tax saved over ${yrs(N)}`,`${N} 年合计省税`,`Cukai dijimatkan ${N} tahun`),ab(sv*N)]],
   spec:{x:rng(0,N),xf:v=>L('Yr '+v,'第'+v+'年','Thn '+v),ser:[{v:pot,c:'a2',r:pot.map((v,j)=>v-own[j]),n:L('Assumed growth','假设收益','Pertumbuhan andaian')},{v:own,c:'a1',n:L('Your contributions','您的供款','Caruman anda')},{v:cum,c:'l1',n:L('Tax saved so far','累计省税','Cukai dijimatkan')}]},
   ins:x===0?[['tax',L('No tax is due at this income, so PRS would not reduce it. It still builds retirement savings.','此收入无需缴税，PRS 不会再减税，但仍可累积退休储蓄。','Tiada cukai pada pendapatan ini, jadi PRS tidak mengurangkannya. Ia masih membina simpanan persaraan.')]]:
-  [['tax',L(`${rm(k)} in PRS → ${rm(rel)} relief → <b>${rm(sv)}</b> less tax at your ${mr*100}% marginal rate. Tax: ${rm(x)} → ${rm(y)}.`,`PRS ${rm(k)} → 减免 ${rm(rel)} → 按 ${mr*100}% 边际税率少缴 <b>${rm(sv)}</b>。税款：${rm(x)} → ${rm(y)}。`,`${rm(k)} dalam PRS → pelepasan ${rm(rel)} → cukai kurang <b>${rm(sv)}</b> pada kadar marginal ${mr*100}%. Cukai: ${rm(x)} → ${rm(y)}.`)],
+  [['tax',L(`${rm(k)} in PRS → ${rm(rel)} relief → <b>${rm(sv)}</b> less tax at your ${mp}% marginal rate. Tax: ${rm(x)} → ${rm(y)}.`,`PRS ${rm(k)} → 减免 ${rm(rel)} → 按 ${mp}% 边际税率少缴 <b>${rm(sv)}</b>。税款：${rm(x)} → ${rm(y)}。`,`${rm(k)} dalam PRS → pelepasan ${rm(rel)} → cukai kurang <b>${rm(sv)}</b> pada kadar marginal ${mp}%. Cukai: ${rm(x)} → ${rm(y)}.`)],
    ['cash',L(`So it really costs you <b>${rm(k-sv)}</b> this year, and all ${rm(k)} goes into your own account.`,`所以今年实际只花 <b>${rm(k-sv)}</b>，而全部 ${rm(k)} 都进入您自己的户头。`,`Jadi kos sebenar hanya <b>${rm(k-sv)}</b> tahun ini, dan kesemua ${rm(k)} masuk ke akaun anda sendiri.`)],
    ['plus',k<3000?L(`Each extra <b>RM100</b>, up to RM3,000, saves about <b>${rm(100*mr)}</b> more tax.`,`每多供 <b>RM100</b>（上限 RM3,000），约多省 <b>${rm(100*mr)}</b> 税。`,`Setiap <b>RM100</b> tambahan, sehingga RM3,000, menjimatkan kira-kira <b>${rm(100*mr)}</b> lagi cukai.`):L(`You've reached the <b>RM3,000</b> relief limit${k>3000?'; the extra does not lower tax':''}.`,`已达 <b>RM3,000</b> 减免上限${k>3000?'，超出部分不能减税':''}。`,`Anda sudah capai had pelepasan <b>RM3,000</b>${k>3000?'; lebihan tidak mengurangkan cukai':''}.`)],
    ['grow',L(`After ${yrs(N)}: <b>${ab(own[N])}</b> put in, about <b>${ab(pot[N])}</b> at an assumed ${+(r*100).toFixed(2)}% a year.`,`${N} 年后：投入 <b>${ab(own[N])}</b>，按假设年回报 ${+(r*100).toFixed(2)}% 约 <b>${ab(pot[N])}</b>。`,`Selepas ${N} tahun: <b>${ab(own[N])}</b> dimasukkan, kira-kira <b>${ab(pot[N])}</b> pada andaian ${+(r*100).toFixed(2)}% setahun.`)]],
@@ -527,6 +529,7 @@ const calc=k=>{for(const f of[...F[k],...CMP[k].flatMap(f=>f[7]?[f,f[7]]:[f])])i
 /* Learn visuals */
 const vals=fs=>{for(const f of fs)if(f[1]!=='money')$(f[0]+'V').textContent=show(f,val(f[0]))};
 const hero=()=>{const a=path(0,300,.05,35),b=path(0,300,.05,35,10);SP.hero={x:rng(25,60),xf:v=>String(v),still:1,ser:[{v:a,c:'a2',n:L(`Start at 25: ${ab(a[35])}`,`25岁开始：${ab(a[35])}`,`Mula 25: ${ab(a[35])}`)},{v:b,c:'a1',n:L(`Start at 35: ${ab(b[35])}`,`35岁开始：${ab(b[35])}`,`Mula 35: ${ab(b[35])}`)}]};plot('hero');
+ $('hook').textContent=L(`Don't let waiting 10 years cost you ${ab(a[35]-b[35])}`,`别让晚10年开始，白白少了 ${ab(a[35]-b[35])}`,`Jangan biarkan menunggu 10 tahun merugikan anda ${ab(a[35]-b[35])}`);
  $('hcap').textContent=L(`+${ab(a[35]-b[35])} from just RM36,000 more. Assumed 5% a year, before fees; a scenario, not a forecast.`,`只多投入 RM36,000，多了 ${ab(a[35]-b[35])}。假设年回报5%，未计费用；情境模拟，不是预测。`,`+${ab(a[35]-b[35])} daripada hanya RM36,000 tambahan. Andaian 5% setahun, sebelum fi; senario, bukan ramalan.`)};
 const early=()=>{vals(EF);const m=val('lMon'),s=val('lAge'),w=Math.min(val('lLate'),59-s),r=val('lRate')/100,g=val('lInf')/100,Y=60-s;
  const A=path(0,m,r,Y),own=rng(0,Y).map(j=>m*12*j),B=path(0,m,r,Y,w),R2=A.map((v,j)=>v/(1+g)**j);
@@ -547,7 +550,7 @@ const donut=()=>{const C=2*Math.PI*80;let off=0,o='';BUD.forEach((b,j)=>{const l
 
 /* Copy and email */
 const copy=async(el,tx,back)=>{let ok=true;try{await navigator.clipboard.writeText(tx)}catch{const a=document.createElement('textarea');a.value=tx;a.style.cssText='position:fixed;opacity:0';document.body.append(a);a.select();try{ok=document.execCommand('copy')}catch{ok=false}a.remove()}el.textContent=t(ok?'done':'fail');setTimeout(()=>el.textContent=back(),1800)};
-const T=['tRet','tEdu','tGrow','tPrs','tOwn','tTeam','tOther'];$('ctopic').innerHTML='<option value=""></option>'+T.map(k=>`<option value="${k}"></option>`).join('');
+const T=['tReview','tRet','tEdu','tGrow','tPrs','tOwn','tTeam','tOther'];$('ctopic').innerHTML='<option value=""></option>'+T.map(k=>`<option value="${k}"></option>`).join('');
 const letter=()=>{const p=$('ctopic').value,n=$('cname').value.trim(),b=$('cmsg').value.trim();return{s:t('subj')+(p?C2()+t(p):''),b:[t('hi'),'',b,'',n].join('\n').trim()}};
 const post=()=>{const l=letter();$('csend').href=mailto(l.s,l.b)};
 
@@ -572,7 +575,7 @@ $('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)p
 for(const box of[$('tabs'),...$$('[data-sub]')])box.addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(!d)return;e.preventDefault();const bs=[...box.querySelectorAll('button')],j=bs.indexOf(document.activeElement),n=bs[(j+d+bs.length)%bs.length];n.click();n.focus()});
 
 /* Cassette sides */
-let side='A';const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let side='B';const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const show2=s=>{$('sideA').setAttribute('aria-pressed',s==='A');$('sideB').setAttribute('aria-pressed',s==='B');for(const[i,on]of[['trA',s==='A'],['trB',s==='B'],['tagA',s==='A'],['tagB',s==='B']])$(i).hidden=!on;$('wkl').textContent=t(s==='A'?'sideA':'sideB')};
 const flip=s=>{if(s===side){show2(s);return}side=s;if(still){show2(s);return}const c=$('cas');c.classList.add('flip');setTimeout(()=>{show2(s);c.classList.remove('flip')},350)};
 $('sideA').addEventListener('click',()=>flip('A'));$('sideB').addEventListener('click',()=>flip('B'));
@@ -588,7 +591,7 @@ const speak=l=>{lang=l in LI?l:'en';document.documentElement.lang=lang==='zh'?'z
 for(const b of $$('.lang button'))b.addEventListener('click',()=>{store.set('cpt-lang',b.dataset.l);speak(b.dataset.l)});
 
 /* Inputs */
-document.addEventListener('click',e=>{if(e.target.closest('[data-topic]')){$('ctopic').value='tTeam';post()}const s=e.target.closest('[data-set]');if(s){$('pCon').value=(+s.dataset.set).toLocaleString('en-MY');calc('prs');keep()}});
+document.addEventListener('click',e=>{const tp=e.target.closest('[data-topic]');if(tp){$('ctopic').value=tp.dataset.topic==='review'?'tReview':'tTeam';post()}const s=e.target.closest('[data-set]');if(s){$('pCon').value=(+s.dataset.set).toLocaleString('en-MY');calc('prs');keep()}});
 const wire=(f,fn)=>{const e=$(f[0]);e.addEventListener('input',()=>{fn();keep()});if(f[1]==='money'){e.addEventListener('focus',()=>e.select());e.addEventListener('change',()=>e.value=val(f[0]).toLocaleString('en-MY'))}};
 const hov=k=>{const svg=$('ch-'+k);svg.addEventListener('pointermove',e=>hover(k,e));svg.addEventListener('pointerdown',e=>hover(k,e));svg.addEventListener('pointerleave',()=>{if(SP[k])read(k,SP[k].rj??SP[k].x.length-1)});ro.observe(svg)};
 for(const k in F){for(const f of[...F[k],...CMP[k].flatMap(f=>f[7]?[f,f[7]]:[f])])wire(f,()=>calc(k));hov(k);
